@@ -1,0 +1,8 @@
+Login and signup up part is completed. Delete and update option add for user.
+İnitial user name:user1 password:password1
+
+![Sign In](https://raw.githubusercontent.com/itucsdb1628/itucsdb1628/milestone4-1.png)
+![Invalid user](https://raw.githubusercontent.com/itucsdb1628/itucsdb1628/milestone4-2.png)
+![Sign up](https://raw.githubusercontent.com/itucsdb1628/itucsdb1628/milestone4-3.png)
+![Successfully registered](https://raw.githubusercontent.com/itucsdb1628/itucsdb1628/milestone4-4.png)
+![Timeline page](https://raw.githubusercontent.com/itucsdb1628/itucsdb1628/milestone4-5.png)
