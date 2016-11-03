@@ -11,3 +11,4 @@ Login and signup up part is completed. Delete and update option add for user.
 ![Sign up](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/milestone4-3.png)
 ![Successfully registered](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/milestone4-4.png)
 ![Timeline page](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/milestone4-5.png)
+![Delete update user buttons](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/milestone4-9.png)
