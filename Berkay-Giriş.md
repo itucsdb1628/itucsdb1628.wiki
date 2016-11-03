@@ -1,11 +1,11 @@
-* # Milestone 2
+# **Milestone 2**
 ![ss1](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/Screenshot_3.jpg)
 ![ss2](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/Screenshot_4.jpg)
 ![ss2](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/Screenshot_5.jpg)
 
 ***
 
-* # Milestone 4
+# **Milestone 4**
 These functions can be reached from /adminpanel
 ### Insert to GENRE
 ![M4.ss1](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/Berkay_ss/add_genre.png)
