@@ -13,4 +13,4 @@ If you click hearth symbol of any post, you will like this post and hearth symbo
 
 When you want to sharing a post, you must select a song from drop-down list. Because post table attachs to albumcover table. 
 ##Sharing a post:
-![Timeline Milestone4](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/dislike.png)
+![Timeline Milestone4](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/postforeign.png)
