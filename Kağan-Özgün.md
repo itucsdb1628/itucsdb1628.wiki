@@ -12,3 +12,8 @@ Login and signup up part is completed. Delete and update option add for user.
 ![Successfully registered](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/milestone4-4.png)
 ![Timeline page](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/milestone4-5.png)
 ![Delete update user buttons](https://raw.githubusercontent.com/wiki/itucsdb1628/itucsdb1628/milestone4-9.png)
+
+#Milestone5
+User details table created and connect with userdata table using foreign key. Update, select,delete and insert methods created and a html page created for connecting with user details table.
+(http://i64.tinypic.com/25p08rq.png)
+()
