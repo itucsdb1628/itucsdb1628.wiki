@@ -16,7 +16,7 @@ These functions can be reached from /adminpanel page.
 
 
 When user clicks add button, he/she reaches adding form. After that user has to fill necessary blanks(i.e. album name and release year of album) and select proper cover for an album with select list.
-![](https://s14.postimg.org/7aszepy9d/admin_Panel2.png)
+![](https://s17.postimg.org/hjscn4ltr/admin_Panel2.png)
 
 
 When user clicks update button, he/she reaches updating form. After that user has to fill necessary blanks(i.e. album name and release year of album) and select proper cover for an album with select list to update the album
